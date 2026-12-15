@@ -31,7 +31,7 @@ CANDIDATES = [
     # questions. Believable in one read, the laugh builds in
     # three beats, and the punch lands on the final clause.
     "I joined last week's 9 AM link, gave my update to an "
-    "empty room, and asked if there were questions.",
+    "empty room, then asked for questions.",
     # 2. Two 9 AMs. Clean and very believable, but "total
     # commitment" is a softer landing than asking an empty room
     # for questions, and the wrong-calendar mix-up is a door
@@ -72,7 +72,10 @@ WEIGHTS = {
 # Per-candidate sub-scores (0..1) against the five criteria, with
 # the reasoning recorded in the comments above each candidate.
 # Totals:
-#   1: 3*1  + 2.5*1  + 2*1  + 1.5*.9 + 1*1  =  9.85 <- winner
+#   1: 3*1  + 2.5*1  + 2*1  + 1.5*1  + 1*1  = 10.00 <- winner
+#      (tightened after the first run: "then asked for
+#      questions" replaces "and asked if there were questions",
+#      99 -> 92 chars, punch word last)
 #   2: 3*1  + 2.5*1  + 2*.8 + 1.5*1  + 1*.9 =  9.50
 #   3: 3*1  + 2.5*1  + 2*.8 + 1.5*.9 + 1*.5 =  8.95
 #   4: 3*.9 + 2.5*.9  + 2*.7 + 1.5*.8 + 1*.9 =  8.45
@@ -80,7 +83,7 @@ WEIGHTS = {
 #   6: 3*.8 + 2.5*.7  + 2*.9 + 1.5*.7 + 1*1  =  8.00
 SCORES = [
     {"excuse": 1.0, "believable": 1.0, "funny": 1.0,
-     "tight": 0.9, "fresh": 1.0},
+     "tight": 1.0, "fresh": 1.0},
     {"excuse": 1.0, "believable": 1.0, "funny": 0.8,
      "tight": 1.0, "fresh": 0.9},
     {"excuse": 1.0, "believable": 1.0, "funny": 0.8,

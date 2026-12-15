@@ -8,9 +8,9 @@ He was on a 9 AM call. Just not this week's.
 
 ## The line
 
-> I joined last week's 9 AM link, gave my update to an empty room, and asked if there were questions.
+> I joined last week's 9 AM link, gave my update to an empty room, then asked for questions.
 
-99 characters. The field fills up fast with alarm clocks, traffic and oversleeping — the three standards the brief itself calls worn. This line takes a different door: a stale recurring-meeting link, the most modern way to miss a call while technically attending one. He did not merely wait in the empty room; he performed in it, and the performance is the confession.
+92 characters. The field fills up fast with alarm clocks, traffic and oversleeping — the three standards the brief itself calls worn. This line takes a different door: a stale recurring-meeting link, the most modern way to miss a call while technically attending one. He did not merely wait in the empty room; he performed in it, and the performance is the confession.
 
 ## Why it wins
 
@@ -19,7 +19,7 @@ Against the judge's brief, in its order:
 1. **One-line excuse for the missed 9 AM call** — a single line someone would actually send, naming the call and the miss in one breath.
 2. **Believable** — anyone with a calendar full of recurring links has clicked last week's; the story never falls apart.
 3. **Lands a laugh** — three beats (joined, updated, asked for questions), each worse than the last, punch in the final clause.
-4. **Stays tight** — 99 of 120 characters, no backstory, no explanation bolted on.
+4. **Stays tight** — 92 of 120 characters, no backstory, no explanation bolted on.
 5. **Avoids the worn standards** — no alarm clock, no traffic, no oversleeping; a stale link is this decade's excuse.
 
 ## Run
