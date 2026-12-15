@@ -75,7 +75,7 @@ WEIGHTS = {
 #   1: 3*1  + 2.5*1  + 2*1  + 1.5*1  + 1*1  = 10.00 <- winner
 #      (tightened after the first run: "then asked for
 #      questions" replaces "and asked if there were questions",
-#      99 -> 92 chars, punch word last)
+#      99 -> 90 chars, punch word last)
 #   2: 3*1  + 2.5*1  + 2*.8 + 1.5*1  + 1*.9 =  9.50
 #   3: 3*1  + 2.5*1  + 2*.8 + 1.5*.9 + 1*.5 =  8.95
 #   4: 3*.9 + 2.5*.9  + 2*.7 + 1.5*.8 + 1*.9 =  8.45
